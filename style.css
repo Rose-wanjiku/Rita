@@ -1,0 +1,42 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #fff0f5; /* light pink background */
+  color: #2f2f2f; /* dark gray text */
+  font-family: 'Merriweather', serif;
+  padding: 40px;
+  line-height: 1.6;
+}
+
+/* Main Heading (Rose name) */
+h1 {
+  font-family: 'Sacramento', cursive;
+  font-size: 4rem;
+  color: #b22222; /* firebrick red */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Paragraphs or any text */
+p {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* Optional: Add a border or shadow around main content */
+.container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 0 auto;
+}
